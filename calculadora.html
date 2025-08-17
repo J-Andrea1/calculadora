@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="probarCalculadora()">Probar calculadora</button>
+    <script>
+        
+        function suma (a,b){
+            let resultadoSuma = a+b;
+            return resultadoSuma;        
+        }  
+        
+        function resta (a,b){
+            let resultadoResta = a-b;
+            return resultadoResta;
+        }
+
+        function multiplicacion (a,b){
+            let resultadoMultiplicacion = a*b;
+            return resultadoMultiplicacion;
+        }
+
+        function division (a,b){
+            return b !==0? a/b : "No se puede dividir por cero";
+        }
+
+        //calcular operaciones
+
+        function realizarOperacion(num1, num2, operación){
+            if(operacion == "suma"){
+                return resultado = suma(num1, num2);
+            }else if (operación == "resta"){
+                return resultado = resta(num1, num2);
+            }else if (operación == "multiplicacion"){
+                return resultado = multiplicacion(num1, num2);
+            }else if (operación == "division"){
+                return resultado = division(num1, num2);
+            }else{
+                alert("Operación invalida");
+            }
+        }
+        function probarCalculadora(){
+            num1 = parseInt (prompt("Ingrese un número: "));
+            num2 = parseInt (prompt("Ingrese otro número: "));
+            operacion = String (prompt("Ingrese la operación que desea realizar: "));
+            resultado = realizarOperacion(num1, num2, operacion);
+            alert("el resultad es: " + resultado);
+        };
+        
+    </script>
+</body>
+</html>
